@@ -287,7 +287,6 @@
         <div class="bg-slate-50 p-8 sm:p-10 rounded-lg border border-slate-200 shadow-sm">
           <h3 class="font-serif text-2xl font-bold text-navy mb-6">Send Us a Message</h3>
           <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
-            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
             <!-- Replace with your free Web3Forms Access Key -->
             <input type="hidden" name="access_key" value="e1dac4e9-eee5-4f50-8da3-9ebc2bdb684f" />
             <div>
@@ -325,6 +324,8 @@
               <label class="block text-sm font-semibold text-navy mb-1">Message</label>
               <textarea name="message" rows="4" required placeholder="Briefly describe how we can help..." class="w-full px-4 py-2.5 rounded border border-slate-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none"></textarea>
             </div>
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+            <div class="h-captcha" data-captcha="true"></div>
             <button type="submit" class="w-full bg-navy text-gold font-bold py-3 rounded hover:bg-navy-dark transition uppercase tracking-wider text-sm">
               Submit Inquiry
             </button>
@@ -349,5 +350,6 @@
     const mobileMenu = document.getElementById('mobile-menu');
     menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
   </script>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
