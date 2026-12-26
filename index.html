@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N A Ozobu Attorneys Inc | Pretoria CBD</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B1A42',
+            'navy-dark': '#07112B',
+            gold: '#D4AF37',
+            'gold-light': '#F3D878',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased">
+
+  <!-- Top Info Bar (Matches Letterhead Header) -->
+  <div class="bg-navy-dark text-white text-xs sm:text-sm py-2 px-4 border-b border-gold/40">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="tel:+27129944041" class="hover:text-gold transition"><i class="fa-solid fa-phone text-gold mr-1.5"></i>+27 12 994 4041</a>
+        <a href="tel:+27837608351" class="hover:text-gold transition"><i class="fa-solid fa-mobile-screen text-gold mr-1.5"></i>+27 83 760 8351</a>
+        <a href="mailto:info@naozobuattorneys.co.za" class="hover:text-gold transition"><i class="fa-solid fa-envelope text-gold mr-1.5"></i>info@naozobuattorneys.co.za</a>
+      </div>
+      <div class="hidden md:block text-gold italic font-medium">
+        "We listen, We act, We Solve."
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="bg-navy sticky top-0 z-50 shadow-lg border-b-2 border-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo Mark -->
+        <a href="#home" class="flex items-center gap-3">
+          <!-- Replace with your cropped NAO logo PNG if desired -->
+          <div class="w-12 h-12 rounded-full border-2 border-gold flex items-center justify-center bg-navy-dark text-gold font-serif font-bold text-lg tracking-tighter">
+            NAO
+          </div>
+          <div>
+            <span class="block text-white font-serif text-lg sm:text-xl font-bold tracking-wide leading-tight">N A OZOBU</span>
+            <span class="block text-gold text-[10px] sm:text-xs tracking-[0.2em] uppercase">Attorneys Inc</span>
+          </div>
+        </a>
+
+        <!-- Desktop Links -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium uppercase tracking-wider text-white">
+          <a href="#home" class="hover:text-gold transition">Home</a>
+          <a href="#about" class="hover:text-gold transition">About Us</a>
+          <a href="#services" class="hover:text-gold transition">Services</a>
+          <a href="#contact" class="bg-gold text-navy px-5 py-2.5 rounded font-bold hover:bg-gold-light transition">Contact Us</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden text-gold text-2xl focus:outline-none">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-dark px-4 pt-2 pb-6 space-y-3 border-t border-gold/30 text-white uppercase text-sm tracking-wider">
+      <a href="#home" class="block py-2 hover:text-gold">Home</a>
+      <a href="#about" class="block py-2 hover:text-gold">About Us</a>
+      <a href="#services" class="block py-2 hover:text-gold">Services</a>
+      <a href="#contact" class="block py-2 text-gold font-bold">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-navy text-white overflow-hidden">
+    <!-- Subtle Gold Decorative Chevron -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none flex items-center justify-center">
+      <i class="fa-solid fa-scale-balanced text-[28rem] text-gold"></i>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32 text-center">
+      <p class="text-gold uppercase tracking-[0.25em] text-xs sm:text-sm font-semibold mb-4">
+        Pretoria CBD, South Africa
+      </p>
+      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+        N A Ozobu Attorneys Inc
+      </h1>
+      <p class="text-gold-light text-xl sm:text-2xl font-serif italic mb-8">
+        We listen, We act, We Solve.
+      </p>
+      <p class="max-w-2xl mx-auto text-slate-200 text-base sm:text-lg mb-10">
+        Dedicated, results-driven legal representation for individuals and businesses across South Africa—providing clear guidance in immigration, family law, litigation, labour, and commercial matters.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="#contact" class="bg-gold text-navy font-bold px-8 py-3.5 rounded shadow-lg hover:bg-gold-light transition uppercase tracking-wider text-sm">
+          Book a Consultation
+        </a>
+        <a href="#services" class="border-2 border-gold text-gold font-bold px-8 py-3.5 rounded hover:bg-gold hover:text-navy transition uppercase tracking-wider text-sm">
+          Explore Our Services
+        </a>
+      </div>
+    </div>
+    <!-- Gold bottom accent stripe -->
+    <div class="h-2 bg-gradient-to-r from-navy via-gold to-navy"></div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-12 items-center">
+        <div class="md:col-span-5">
+          <div class="bg-navy text-white p-8 rounded-lg shadow-xl border-t-4 border-gold">
+            <div class="w-16 h-16 rounded-full border-2 border-gold flex items-center justify-center mb-6 text-gold text-2xl">
+              <i class="fa-solid fa-scale-balanced"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold mb-2">N A Ozobu</h3>
+            <p class="text-gold text-sm uppercase tracking-widest mb-4">Director / Attorney</p>
+            <p class="text-slate-200 text-sm leading-relaxed mb-6">
+              Located in the heart of Pretoria CBD at 607 Olivetti Building, we combine sharp legal insight with compassionate client care.
+            </p>
+            <div class="border-t border-gold/30 pt-4 text-sm text-gold-light italic">
+              "We listen, We act, We Solve."
+            </div>
+          </div>
+        </div>
+
+        <div class="md:col-span-7">
+          <p class="text-gold uppercase tracking-widest text-xs font-bold mb-2">About Our Firm</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy mb-6">Committed to Justice, Integrity & Practical Solutions</h2>
+          <p class="text-slate-600 leading-relaxed mb-4">
+            <strong>Ozobu Attorneys Inc</strong> is a dynamic law firm based in Pretoria CBD, committed to providing accessible, strategic, and ethical legal services. We understand that every legal matter carries real personal or commercial weight.
+          </p>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            Whether you are navigating complex South African immigration and visa applications, resolving a family law or labour dispute, pursuing a civil claim, or protecting your business through watertight contracts, our team stands beside you at every step.
+          </p>
+          <div class="grid sm:grid-cols-3 gap-4 mt-8">
+            <div class="p-4 bg-slate-50 border-l-4 border-gold rounded">
+              <h4 class="font-bold text-navy mb-1">We Listen</h4>
+              <p class="text-xs text-slate-600">Every strategy starts with understanding your unique situation.</p>
+            </div>
+            <div class="p-4 bg-slate-50 border-l-4 border-gold rounded">
+              <h4 class="font-bold text-navy mb-1">We Act</h4>
+              <p class="text-xs text-slate-600">Decisive, timely legal execution with clear communication.</p>
+            </div>
+            <div class="p-4 bg-slate-50 border-l-4 border-gold rounded">
+              <h4 class="font-bold text-navy mb-1">We Solve</h4>
+              <p class="text-xs text-slate-600">Focused on practical, lasting outcomes for our clients.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <p class="text-gold uppercase tracking-widest text-xs font-bold mb-2">Practice Areas</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy mb-4">Our Legal Services</h2>
+        <div class="w-20 h-1 bg-gold mx-auto"></div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service Item -->
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-passport text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Immigration Matters & Visa Facilitation</h3>
+          <p class="text-slate-600 text-sm">Assistance with South African visas, permits, permanent residency, appeals, and immigration compliance.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-people-roof text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Family Law Matters</h3>
+          <p class="text-slate-600 text-sm">Divorces, maintenance, child custody and contact, domestic violence interdicts, and antenuptial contracts.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-gavel text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">General Litigations</h3>
+          <p class="text-slate-600 text-sm">Representation in Magistrate's Court and High Court disputes across civil and commercial matters.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-file-signature text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Contract & Agreement</h3>
+          <p class="text-slate-600 text-sm">Drafting, reviewing, and negotiating commercial agreements, leases, MOUs, and service contracts.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-hand-holding-dollar text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Debt Collection</h3>
+          <p class="text-slate-600 text-sm">Efficient recovery of outstanding debts through letters of demand, summons, and enforcement orders.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-building text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Real Estates & Properties</h3>
+          <p class="text-slate-600 text-sm">Property disputes, lease agreements, evictions, and legal guidance on real estate transactions.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-scale-balanced text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Legal and Civil Claims</h3>
+          <p class="text-slate-600 text-sm">Pursuing and defending civil claims, breach of contract claims, and damages actions.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-briefcase text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Labour Matters</h3>
+          <p class="text-slate-600 text-sm">CCMA representations, unfair dismissal disputes, disciplinary hearings, and employment contracts.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-car-burst text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Road Accident Claims</h3>
+          <p class="text-slate-600 text-sm">Guidance and representation for Road Accident Fund (RAF) personal injury and loss of support claims.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition">
+          <i class="fa-solid fa-scroll text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Estate Administration</h3>
+          <p class="text-slate-600 text-sm">Drafting of wills, winding up of deceased estates, and Master's Office administration.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-100 hover:border-gold hover:shadow-md transition sm:col-span-2 lg:col-span-2">
+          <i class="fa-solid fa-building-shield text-gold text-2xl mb-4"></i>
+          <h3 class="font-bold text-navy text-lg mb-2">Liquidations and Sequestration</h3>
+          <p class="text-slate-600 text-sm">Professional legal support for voluntary surrender, compulsory sequestrations, business rescue, and company liquidations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <p class="text-gold uppercase tracking-widest text-xs font-bold mb-2">Get In Touch</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy mb-4">Contact Ozobu Attorneys Inc</h2>
+        <div class="w-20 h-1 bg-gold mx-auto"></div>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-12">
+        <!-- Contact Details Card -->
+        <div class="bg-navy text-white p-8 sm:p-10 rounded-lg shadow-xl border-b-4 border-gold">
+          <h3 class="font-serif text-2xl font-bold mb-6 text-gold">Office Information</h3>
+          <ul class="space-y-6 text-sm sm:text-base">
+            <li class="flex items-start gap-4">
+              <i class="fa-solid fa-location-dot text-gold text-xl mt-1"></i>
+              <div>
+                <strong class="block text-gold-light mb-0.5">Physical Address</strong>
+                607 Olivetti Building, 237 Sophia de Bruyn Street,<br />Pretoria CBD, South Africa
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <i class="fa-solid fa-phone text-gold text-xl mt-1"></i>
+              <div>
+                <strong class="block text-gold-light mb-0.5">Telephone & Mobile</strong>
+                <a href="tel:+27129944041" class="hover:text-gold">+27 12 994 4041</a> | <a href="tel:+27837608351" class="hover:text-gold">+27 83 760 8351</a>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <i class="fa-solid fa-envelope text-gold text-xl mt-1"></i>
+              <div>
+                <strong class="block text-gold-light mb-0.5">Email Addresses</strong>
+                <a href="mailto:info@naozobuattorneys.co.za" class="block hover:text-gold">info@naozobuattorneys.co.za</a>
+                <a href="mailto:tonia@naozobuattorneys.co.za" class="block hover:text-gold">tonia@naozobuattorneys.co.za</a>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <i class="fa-solid fa-globe text-gold text-xl mt-1"></i>
+              <div>
+                <strong class="block text-gold-light mb-0.5">Website</strong>
+                www.naozobuattorneys.co.za
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Form (Connect to Web3Forms / Formspree for free) -->
+        <div class="bg-slate-50 p-8 sm:p-10 rounded-lg border border-slate-200 shadow-sm">
+          <h3 class="font-serif text-2xl font-bold text-navy mb-6">Send Us a Message</h3>
+          <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+            <!-- Replace with your free Web3Forms Access Key -->
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+            <div>
+              <label class="block text-sm font-semibold text-navy mb-1">Full Name</label>
+              <input type="text" name="name" required placeholder="Your full name" class="w-full px-4 py-2.5 rounded border border-slate-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none" />
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-semibold text-navy mb-1">Email Address</label>
+                <input type="email" name="email" required placeholder="you@example.com" class="w-full px-4 py-2.5 rounded border border-slate-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none" />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-navy mb-1">Phone Number</label>
+                <input type="tel" name="phone" placeholder="+27 ..." class="w-full px-4 py-2.5 rounded border border-slate-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-navy mb-1">Legal Matter</label>
+              <select name="service" class="w-full px-4 py-2.5 rounded border border-slate-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none bg-white">
+                <option>Immigration Matters & Visa Facilitation</option>
+                <option>Family Law Matters</option>
+                <option>General Litigations</option>
+                <option>Contract & Agreement</option>
+                <option>Debt Collection</option>
+                <option>Real Estates & Properties</option>
+                <option>Legal and Civil Claims</option>
+                <option>Labour Matters</option>
+                <option>Road Accident Claims</option>
+                <option>Estate Administration</option>
+                <option>Liquidations and Sequestration</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-navy mb-1">Message</label>
+              <textarea name="message" rows="4" required placeholder="Briefly describe how we can help..." class="w-full px-4 py-2.5 rounded border border-slate-300 focus:border-gold focus:ring-1 focus:ring-gold outline-none"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-navy text-gold font-bold py-3 rounded hover:bg-navy-dark transition uppercase tracking-wider text-sm">
+              Submit Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-dark text-slate-300 py-8 border-t-2 border-gold text-center text-sm">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="font-serif text-gold text-lg font-bold mb-1">N A Ozobu Attorneys Inc</p>
+      <p class="italic text-xs text-slate-400 mb-3">We listen, We act, We Solve.</p>
+      <p>&copy; <span id="year"></span> N A Ozobu Attorneys Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
